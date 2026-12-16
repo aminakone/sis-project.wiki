@@ -12,3 +12,8 @@
 
 ## Tests
 15 tests run with `./scripts/test.sh`: 7 unit tests (validation) and 8 integration tests (CRUD against PostgreSQL).
+
+## Test list
+Unit: valid id, invalid id, valid name, invalid name, valid email, invalid email, department.
+
+Integration: add and list, duplicate id rejected, duplicate email rejected, update changes email, update of a missing student fails, delete removes the student, delete of a missing student fails, failed update rolls back.
