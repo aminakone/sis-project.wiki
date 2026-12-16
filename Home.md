@@ -14,3 +14,4 @@ A C++ command-line student records app on PostgreSQL, running in Docker containe
 ## Design and notes
 - [[Architecture]]
 - [[Problems and lessons]]
+- [Weekly progress](Weekly-progress)
