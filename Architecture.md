@@ -8,3 +8,11 @@ Two containers on one private bridge network:
 - `sis-pgdata`: named volume holding the database files
 
 The host talks to the app through the `./sis` wrapper (`docker exec`).
+
+## Data lifecycle
+
+| Action | Containers | Network | Volume |
+|---|---|---|---|
+| start.sh | started | created if missing | created if missing |
+| stop.sh | removed | removed | kept |
+| reset.sh | removed | removed | removed |
